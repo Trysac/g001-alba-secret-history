@@ -17,12 +17,12 @@ creatures that come out of the dark, and escape before dawn.
 
 ## Play it
 
-- **In your browser:** [trysac.github.io/Unity-Game-Alba-Secret-History](https://trysac.github.io/Unity-Game-Alba-Secret-History/)
+- **In your browser:** [trysac.github.io/g001-alba-secret-history](https://trysac.github.io/g001-alba-secret-history/)
 - **On itch.io:** [trysac.itch.io/alba-secret-history](https://trysac.itch.io/alba-secret-history)
 - **Get the code:** fork this repository, or clone it:
 
   ```bash
-  git clone https://github.com/Trysac/Unity-Game-Alba-Secret-History.git
+  git clone https://github.com/Trysac/g001-alba-secret-history.git
   ```
 
 ## Run it
