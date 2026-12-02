@@ -136,7 +136,7 @@ Settings: music and sound volume, look speed, inverted look and brightness, save
 
 ## History
 
-*Alba* began in 2021 as a university homework at the Technological University of Peru (UTP): a
+*Alba* began in 2021 as a homework assignment at a university: a
 first-person horror proof of concept made with Asset Store art. It had a title over the
 Calanais stones, a flashlight, four weapon slots, potions, blue orbs and purple gems, spider-like
 creatures and an ogre in a castle courtyard, a blue portal to escape through, and "You Escaped"

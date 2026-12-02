@@ -16,7 +16,7 @@ Everything in the game was made for this project, except the Exo 2 font.
 
 ## The 2021 version
 
-The original *Alba* was a university homework at the Technological University of Peru (UTP).
+The original *Alba* was a homework assignment at a university.
 Its Unity project was never in this repository: it lived on a university SharePoint with an
 executable, and it used free Unity Asset Store packages and level music downloaded from
 YouTube, as its README said. None of that was used for the rebuild. The repository only kept
